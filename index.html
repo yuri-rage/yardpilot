@@ -632,6 +632,44 @@
                 </div>
             </main>
         </div>
+        <!-- Notice of the new version, shown on every page load -->
+        <div
+            id="beta-modal"
+            class="modal-overlay"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="beta-title"
+            aria-describedby="beta-text"
+        >
+            <div class="modal-content beta-modal-content">
+                <div class="modal-header">
+                    <h3 id="beta-title">A new YardPilot is ready to try</h3>
+                </div>
+                <div id="beta-text" class="modal-body">
+                    <p>
+                        <strong>YardPilot 2</strong> is now in beta, and will replace this
+                        version. It has a new planner, and you can draw and edit your yard on
+                        the map. Please give it a try.
+                    </p>
+                    <p>
+                        It opens the same perimeter, fence and macro files. Your settings here
+                        do not carry over, and macros are for ArduPilot Rover only.
+                    </p>
+                    <p>This version stays available here for now.</p>
+                </div>
+                <div class="modal-footer">
+                    <button id="btn-beta-stay" class="btn btn-secondary" type="button">
+                        Stay here
+                    </button>
+                    <a
+                        id="btn-beta-open"
+                        class="btn btn-primary"
+                        href="https://yardpilot-beta.yurirage.com"
+                        >Try the beta</a
+                    >
+                </div>
+            </div>
+        </div>
         <!-- Help Modal -->
         <div id="help-modal" class="modal-overlay">
             <div class="modal-content">

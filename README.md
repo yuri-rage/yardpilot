@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This version of YardPilot is deprecated.** Please use YardPilot 2, now in beta: **[yardpilot-beta.yurirage.com](https://yardpilot-beta.yurirage.com)** ([source code](https://github.com/yuri-rage/yardpilot-v2)).
+>
+> The original stays available at [yardpilot.yurirage.com](https://yardpilot.yurirage.com) while the beta gets some use.
+
 ![YardPilot](assets/logo.png)
 
 [YardPilot](https://yardpilot.yurirage.com) is an advanced, client-side coverage path planner designed to calculate optimized trajectories for autonomous lawnmowers, agricultural rovers, and survey applications.

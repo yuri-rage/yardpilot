@@ -1773,3 +1773,25 @@ window.addEventListener("keydown", (e) => {
         helpModal.classList.remove("active");
     }
 });
+
+// ── Notice of the New Version ─────────────────────────────
+
+const betaModal = document.getElementById("beta-modal");
+
+// Removed rather than hidden, so its buttons cannot be reached with the keyboard.
+function closeBetaModal() {
+    betaModal.remove();
+}
+
+document
+    .getElementById("btn-beta-stay")
+    .addEventListener("click", closeBetaModal);
+betaModal.addEventListener("click", (e) => {
+    if (e.target === betaModal) closeBetaModal();
+});
+window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeBetaModal();
+});
+
+betaModal.classList.add("active");
+document.getElementById("btn-beta-open").focus();

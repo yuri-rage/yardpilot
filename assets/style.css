@@ -1251,3 +1251,17 @@ body {
 .macro-modal-content.drag-over .macro-drop-overlay {
     display: flex;
 }
+
+/* ── Notice of the new version ───────────────────────── */
+
+.beta-modal-content {
+    max-width: 460px;
+}
+
+.beta-modal-content .modal-body p:last-child {
+    margin-bottom: 0;
+}
+
+.beta-modal-content a.btn {
+    text-decoration: none;
+}
